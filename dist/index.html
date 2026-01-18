@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neon Runner | 3D Endless Game</title>
+  <script type="module" crossorigin src="/assets/index-avUkx6NF.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Bvb3FFng.css">
+</head>
+
+<body>
+    <div id="game-container">
+        <!-- Canvas will be injected here -->
+        <div id="ui-overlay">
+            <div id="score-container">
+                Distance: <span id="score-value">0</span>m
+            </div>
+
+            <div id="start-screen" class="overlay-screen active">
+                <h1>NEON RUNNER</h1>
+                <p>Use Arrow Keys to Move & Jump</p>
+                <!-- Auth UI injected here by script -->
+                <button id="start-btn">START GAME</button>
+            </div>
+
+            <div id="game-over-screen" class="overlay-screen">
+                <h2>CRASHED!</h2>
+                <p>Final Distance: <span id="final-score">0</span>m</p>
+                <div id="leaderboard"
+                    style="margin: 20px 0; max-height: 200px; overflow-y: auto; text-align: left; width: 100%;">
+                    <h3 style="color: var(--primary); border-bottom: 2px solid var(--primary);">Leaderboard</h3>
+                    <div id="leaderboard-list"></div>
+                </div>
+                <button id="restart-btn">RETRY</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
